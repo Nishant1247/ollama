@@ -13,7 +13,7 @@ concurrency:
 on:
   push:
     branches:
-      - main
+      - 'verify/20591-cache-a2be3df'
     paths:
       - 'go.mod'
       - 'go.sum'
